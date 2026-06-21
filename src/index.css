@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;700&family=Fredoka:wght@700;800&display=swap');
+
+:root {
+  --background: #fffdf5;
+  --foreground: #1e293b;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #8b5cf6;
+  --accent-foreground: #ffffff;
+  --accent-light: rgba(139, 92, 246, 0.1);
+  --secondary: #f472b6;
+  --tertiary: #fbbf24;
+  --quaternary: #34d399;
+  --border: #1e293b;
+  --border-soft: #e2e8f0;
+  --input: #ffffff;
+  --card: #ffffff;
+  --ring: #8b5cf6;
+  --shadow-pop: 4px 4px 0 0 #1e293b;
+  --shadow-pop-hover: 6px 6px 0 0 #1e293b;
+  --shadow-pop-active: 2px 2px 0 0 #1e293b;
+  --shadow-soft-pink: 8px 8px 0 0 #f472b6;
+  --shadow-soft-slate: 8px 8px 0 0 #e2e8f0;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  --container-padding: 52px;
+  --container-padding-mobile: 22px;
+  font-family:
+    'Plus Jakarta Sans', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--foreground);
+  background-color: transparent;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(251, 191, 36, 0.32), transparent 18%),
+    radial-gradient(circle at top right, rgba(139, 92, 246, 0.16), transparent 16%),
+    linear-gradient(180deg, #fffdf5 0%, #fff8e7 100%);
+}
+
+body,
+button,
+a,
+input,
+textarea {
+  font: inherit;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  border: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+#root {
+  width: min(1700px, calc(100% - 40px));
+  margin: 0 auto;
+  padding-bottom: 32px;
+  position: relative;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: -0.03em;
+}
+
+::selection {
+  color: white;
+  background: var(--accent);
+}
